@@ -4,7 +4,7 @@
 
 ## 🌟 About Me:
 
-👩‍💻 Computer Science Engineering Student (Final Year)  
+👩‍💻 Computer Science and Engineering Student 
 
 💡 Passionate about building real-world applications and solving practical problems  
 
